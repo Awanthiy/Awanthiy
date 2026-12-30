@@ -1,6 +1,5 @@
-Hey 👋, I'm Awanthi!
+# Hey 👋, I'm Awanthi!
 
- 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Awanthiy&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 
@@ -9,9 +8,14 @@ Hey 👋, I'm Awanthi!
   <a href="https://codepen.io/Awanthi-Yashodara"><img src="https://img.shields.io/badge/CodePen-131417?style=for-the-badge&logo=codepen&logoColor=white"></a>
   <a href="https://medium.com/@awanthiyashodarax"><img src="https://img.shields.io/badge/Medium-292929?style=for-the-badge&logo=medium&logoColor=white"></a>
 </p>
-Glad to see you here!
 
-I'm an undergraduate student with a passion for UX/UI design and front-end development. I care about the details — spacing, motion, hierarchy — and enjoy turning that attention into interfaces that feel effortless to use. Outside of coursework, I build small personal projects to keep sharpening my craft and staying current with the field.
+Glad to see you here! 👋
+
+I'm a **Software Engineering graduate** with a passion for **full-stack development, UI/UX design, and building practical software solutions**.
+
+I enjoy turning ideas into functional, intuitive applications — from designing user interfaces to developing APIs, managing databases, and connecting everything together. I'm particularly interested in creating clean, scalable, and user-friendly web applications while continuously learning new technologies.
+
+Outside of professional work, I build personal and academic projects to strengthen my skills and explore new technologies.
 
 <br/>
 
@@ -21,12 +25,14 @@ I'm an undergraduate student with a passion for UX/UI design and front-end devel
 <td valign="middle" width="50%">
 
 <ul>
-<li>🎓 BSc (Hons) Software Engineering Undergraduate</li>
+<li>🎓 BSc (Hons) Software Engineering Graduate</li>
 <li>💻 Full-Stack Developer</li>
-<li>🎨 UI/UX Designer</li>
-<li>🌱 Currently learning Flutter & Node.js</li>
-<li>🚀 Building a Digital Tea Collection Management System</li>
-<li>🌍 Open to Remote Opportunities</li>
+<li>🎨 UI/UX Enthusiast</li>
+<li>⚛️ React & Laravel Developer</li>
+<li>🗄️ MySQL & REST API Development</li>
+<li>🌱 Currently exploring Node.js, Flutter & Next.js</li>
+<li>🚀 Building practical software projects</li>
+<li>🌍 Open to Remote & Graduate Opportunities</li>
 </ul>
 
 </td>
@@ -44,12 +50,15 @@ I'm an undergraduate student with a passion for UX/UI design and front-end devel
 
 ## 🚀 Current Focus
 
-• Flutter
-• Node.js
-• Open Source
-• Front-End Development
+- Full-Stack Web Development
+- React & Laravel
+- Node.js
+- Flutter
+- UI/UX & Front-End Development
+- Cloud & Modern Web Technologies
+- Open Source
 
-## 🛠️ Languages And Tools
+## 🛠️ Languages & Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cs,python,nodejs,js,react,laravel,flutter,dart,css,html,bootstrap,tailwind,php,sass,mysql,firebase,figma,git,github,ps&perline=10" />
@@ -60,4 +69,3 @@ I'm an undergraduate student with a passion for UX/UI design and front-end devel
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Awanthiy&theme=tokyo-night&hide_border=true"/>
 </p>
-
